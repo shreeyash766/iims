@@ -96,6 +96,7 @@ plt.xlabel('X axis')
 plt.ylabel('Y axis')
 plt.title('Prime Numbers vs Normal Numbers')
 
+
 # Legend
 plt.legend()
 
